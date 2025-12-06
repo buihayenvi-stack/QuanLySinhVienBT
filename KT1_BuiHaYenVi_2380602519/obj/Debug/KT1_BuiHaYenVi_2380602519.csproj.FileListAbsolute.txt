@@ -1,0 +1,10 @@
+E:\Program Files\VS\Source\repos\KT1_BuiHaYenVi_2380602519\KT1_BuiHaYenVi_2380602519\bin\Debug\KT1_BuiHaYenVi_2380602519.exe.config
+E:\Program Files\VS\Source\repos\KT1_BuiHaYenVi_2380602519\KT1_BuiHaYenVi_2380602519\bin\Debug\KT1_BuiHaYenVi_2380602519.exe
+E:\Program Files\VS\Source\repos\KT1_BuiHaYenVi_2380602519\KT1_BuiHaYenVi_2380602519\bin\Debug\KT1_BuiHaYenVi_2380602519.pdb
+E:\Program Files\VS\Source\repos\KT1_BuiHaYenVi_2380602519\KT1_BuiHaYenVi_2380602519\obj\Debug\KT1_BuiHaYenVi_2380602519.csproj.AssemblyReference.cache
+E:\Program Files\VS\Source\repos\KT1_BuiHaYenVi_2380602519\KT1_BuiHaYenVi_2380602519\obj\Debug\KT1_BuiHaYenVi_2380602519.frmQLSV.resources
+E:\Program Files\VS\Source\repos\KT1_BuiHaYenVi_2380602519\KT1_BuiHaYenVi_2380602519\obj\Debug\KT1_BuiHaYenVi_2380602519.Properties.Resources.resources
+E:\Program Files\VS\Source\repos\KT1_BuiHaYenVi_2380602519\KT1_BuiHaYenVi_2380602519\obj\Debug\KT1_BuiHaYenVi_2380602519.csproj.GenerateResource.cache
+E:\Program Files\VS\Source\repos\KT1_BuiHaYenVi_2380602519\KT1_BuiHaYenVi_2380602519\obj\Debug\KT1_BuiHaYenVi_2380602519.csproj.CoreCompileInputs.cache
+E:\Program Files\VS\Source\repos\KT1_BuiHaYenVi_2380602519\KT1_BuiHaYenVi_2380602519\obj\Debug\KT1_BuiHaYenVi_2380602519.exe
+E:\Program Files\VS\Source\repos\KT1_BuiHaYenVi_2380602519\KT1_BuiHaYenVi_2380602519\obj\Debug\KT1_BuiHaYenVi_2380602519.pdb
